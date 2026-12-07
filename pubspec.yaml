@@ -1,0 +1,58 @@
+name: readora
+description: "Readora - a reading book app."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  # flutter_localizations needs intl and Flutter pins the exact version itself,
+  # so this one stays "any" on purpose.
+  intl: any
+  cupertino_icons: ^1.0.8
+
+  # look and feel
+  google_fonts: ^6.2.1
+  lottie: ^2.7.0
+  flutter_svg: ^2.0.10
+  smooth_page_indicator: ^1.1.0
+  cached_network_image: ^4.0.3
+
+  # storage, network, files
+  shared_preferences: ^2.3.0
+  http: ^1.2.0
+  path_provider: ^2.1.3
+
+  # EPUB reader
+  archive: ^3.6.1
+  html: ^0.15.4
+  scrollable_positioned_list: ^0.3.8
+  wakelock_plus: ^1.2.8
+
+  # backend (login, books)
+  supabase_flutter: ^2.8.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/animation/
+
+# App icon: run once with   dart run flutter_launcher_icons
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon/app_icon.png"
+  adaptive_icon_background: "#3B2188"
+  adaptive_icon_foreground: "assets/icon/app_icon_fg.png"
